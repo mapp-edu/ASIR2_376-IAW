@@ -250,6 +250,7 @@ const navbarUP5: DefaultTheme.NavItem[] = [
   { text: 'Contenidos', link: '/contenidos/1-introduccion-php' },
   { text: 'Diapositivas', link: '/diapositivas/1-introduccion-php' },
   { text: 'Prácticas', link: '/ejercicios/' },
+  { text: 'Soluciones', link: '/soluciones/' },
 ]
 
 const sidebarUP5: DefaultTheme.SidebarItem[] = [
@@ -295,6 +296,14 @@ const sidebarUP5: DefaultTheme.SidebarItem[] = [
       { text: 'P5.4 Formularios', link: '/ejercicios/4-formularios' },
       { text: 'P5.5 Monitorización de procesos', link: '/ejercicios/5-monitorizacion-procesos' },
       { text: 'P5.6 Zona privada', link: '/ejercicios/6-zona-privada' },
+    ]
+  },
+  {
+    text: '✅ Soluciones',
+    collapsed: true,
+    items: [
+      { text: 'Índice de soluciones', link: '/soluciones/' },
+      { text: 'P5.1 Ejercicios básicos', link: '/soluciones/1-ejercicios-basicos' },
     ]
   },
 ]
